@@ -10,7 +10,9 @@ Backend Repo: https://github.com/cs130-w22/Group-B5-backend
  
 
 ###  Installing Application
+https://github.com/cs130-w22/Group-B5-frontend/wiki/Installing-Application
 
-### Usage Walk-through 
+### Usage Walkthrough 
+https://github.com/cs130-w22/Group-B5-frontend/wiki/User-Walkthrough
 
 
