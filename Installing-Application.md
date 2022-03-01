@@ -37,4 +37,4 @@ Run the project
 ```
 yarn start
 ```
-#### Note: Both projects rely on a .env file with various secrets and API keys. The .env files are not checked into version control. If you require the .env, contact a contributor to this repo for a copy.  
+**Note: Both projects rely on a .env file with various secrets and API keys. The .env files are not checked into version control. If you require the .env, contact a contributor to this repo for a copy.** 
