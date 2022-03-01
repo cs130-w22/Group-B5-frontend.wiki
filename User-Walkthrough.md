@@ -14,4 +14,11 @@ Attempting to use an existing username will result in an error like shown. Addit
 
 <img width="1436" alt="Screen Shot 2022-02-28 at 7 06 34 PM" src="https://user-images.githubusercontent.com/33606565/156097263-c4fa89cc-cc9b-424c-b86c-288e592117f9.png">
 
-Logging in or signing up successfully brings the user to the matchmaking page, where the user can select the parameters for their race. The default options for a race are 'random' and 'easy', but they should be changed according to the user's preference. When you have selected your preferences, click 'start' to 
+Logging in or signing up successfully brings the user to the matchmaking page, where the user can select the parameters for their race. The default options for a race are 'random' and 'easy', but they should be changed according to the user's preference. When you have selected your preferences, click 'start' to begin matchmaking. Alternatively, if you have a friend that has already created a private lobby, input their lobby code under "Join Lobby" and click the button.
+
+<img width="1435" alt="Screen Shot 2022-02-28 at 7 54 28 PM" src="https://user-images.githubusercontent.com/33606565/156101785-221b0c26-f69b-4b4e-98fe-488aaa3d3efb.png">
+Creating a private lobby will bring the user to a waiting room for that lobby. The lobby code can be distributed to friends to allow them to join the lobby. When everyone is ready, one person in the room should click on the start button, initiating the race. 
+
+ 
+<img width="1433" alt="Screen Shot 2022-02-28 at 8 16 40 PM" src="https://user-images.githubusercontent.com/33606565/156103907-bc7462c7-2fd9-463e-9ddd-a4f7f41bdd42.png">
+Alternatively, if the selected matchmaking mode is 'private', then one of two things can happen. If the server cannot find an opponent who is also searching and selected a the same difficulty, then the user will be in the waiting screen until they are matched. They can stop this searching by clicking the 'stop searching' button. If the server can immediately match them with an opponent, the user will go immediately to the race window. 
