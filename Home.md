@@ -7,8 +7,8 @@ Backend Repo: https://github.com/cs130-w22/Group-B5-backend/
 
 [Leetracer website here!](https://leetracer.herokuapp.com/)
 
-#### Installing Application
+### Installing Application
 https://github.com/cs130-w22/Group-B5-frontend/wiki/Installing-Application
 
-#### User Walkthrough
+### User Walkthrough
 https://github.com/cs130-w22/Group-B5-frontend/wiki/User-Walkthrough
