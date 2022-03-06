@@ -22,3 +22,9 @@ Creating a private lobby will bring the user to a waiting room for that lobby. T
  
 <img width="1433" alt="Screen Shot 2022-02-28 at 8 16 40 PM" src="https://user-images.githubusercontent.com/33606565/156103907-bc7462c7-2fd9-463e-9ddd-a4f7f41bdd42.png">
 Alternatively, if the selected matchmaking mode is 'private', then one of two things can happen. If the server cannot find an opponent who is also searching and selected a the same difficulty, then the user will be in the waiting screen until they are matched. They can stop this searching by clicking the 'stop searching' button. If the server can immediately match them with an opponent, the user will go immediately to the race window. 
+
+<img width="1428" alt="Screen Shot 2022-03-05 at 4 44 33 PM" src="https://user-images.githubusercontent.com/33606565/156904583-0cdd3479-ff44-4875-a52b-d9793ea0ef8c.png">
+Once the race has started, you will have the question given to you and a space to write your answer in the provided starter code. Press the 'submit' button to submit your code and get a response. If the code does not pass all test cases, you will be told how many testcases you passed and the last testcase that you failed in the submission. When any player in the race submits their code, a notification on their success is sent to everyone in the race. 
+
+<img width="1428" alt="Screen Shot 2022-03-05 at 4 36 27 PM" src="https://user-images.githubusercontent.com/33606565/156904589-1cedb28c-f6a0-41ba-ab1f-0d023dbb80c2.png">
+When a player submits code that passes all testcases, all users' races end, and a window appears notifying them of the winner. You can then exit back to the matchmaking page to play again. 
